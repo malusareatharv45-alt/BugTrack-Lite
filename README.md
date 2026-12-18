@@ -354,11 +354,14 @@ AI assistance was used as a development aid. The resulting application behavior 
 
 \## Author
 
-
-
 Atharv Malusare
-
-
 
 GitHub: https://github.com/malusareatharv45-alt
 
+## Screenshots
+
+### Dashboard
+![BugTrack Lite Dashboard](screenshots/dashboard.png)
+
+### Create Bug
+![Create Bug Modal](screenshots/create-bug.png)
